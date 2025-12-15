@@ -1,0 +1,14 @@
+# Build artifacts
+build/
+*.spec
+
+# Data files
+data/
+dist/uploads/
+dist/data/
+dist/*.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
